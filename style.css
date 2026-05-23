@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+.container { max-width: 700px; margin: auto; background: white; padding: 30px; border-radius: 10px; }
+h1 { color: #1F4E79; text-align: center; }
+input, textarea { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+button { background: #1F4E79; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+button:hover { background: #163a5f; }
+.task-card { background: #f9f9f9; border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 8px; }
+.task-card h3 { color: #1F4E79; margin: 0 0 5px 0; }
+.delete-btn { background: #e74c3c; margin-top: 8px; }
